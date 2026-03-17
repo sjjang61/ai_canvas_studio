@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+/* ReactFlow 기본 오버라이드 */
+.react-flow__edge-path {
+  stroke-width: 2;
+}
+
+.react-flow__panel {
+  margin: 0;
+}
+
+/* 테마 전환 트랜지션 */
+.react-flow__controls,
+.react-flow__controls-button,
+.react-flow__minimap {
+  transition: background 0.2s, border-color 0.2s;
+}
+
+/* 스크롤바 — 다크 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2d3148;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4168;
+}
